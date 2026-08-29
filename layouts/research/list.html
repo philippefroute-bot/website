@@ -94,6 +94,7 @@
         {{ end }}
         <div class="entry-links">
           {{ with .Params.book_url }}<a href="{{ . }}" class="link-pill" target="_blank">Publisher</a>{{ end }}
+          {{ range .Params.editions }}<a href="{{ .url }}" class="link-pill" target="_blank">{{ .label }}</a>{{ end }}
           {{ with .Params.pdf }}<a href="{{ . }}" class="link-pill" target="_blank">PDF</a>{{ end }}
         </div>
       </div>

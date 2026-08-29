@@ -10,4 +10,4 @@ Mais lorsque la science rejoint la politique, la confiance envers la science chu
 
 Il est important de comprendre les ressorts de cette défiance, en particulier lorsque l'on a besoin d'expertise pour éclairer la prise de décision dans un contexte électoral. La question dépasse la sociologie des croyances : elle touche aux fondements de la démocratie représentative, à la place accordée aux corps intermédiaires du savoir, et à la manière dont les institutions produisent et communiquent la preuve.
 
-Un prochain ouvrage aux éditions EMS devrait nous apporter des éclairages précieux sur le sujet. Affaire à suivre…
+C'est désormais chose faite : l'ouvrage *La défiance de la société envers la science — Plaidoyer pour une science engagée*, coécrit avec Olivier Meier, est paru aux éditions EMS et disponible en français comme en anglais ([édition française](https://editions-ems.fr/boutique/la-defiance-de-la-societe-envers-la-science/) · [English edition](https://editions-ems.fr/boutique/societys-distrust-of-science/)). Retrouvez-le également dans la rubrique [Recherche](/research/).
