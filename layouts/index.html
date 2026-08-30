@@ -26,7 +26,16 @@
       <a href="mailto:{{ . }}" class="btn-primary">Contact</a>
       {{ end }}
       {{ with site.Params.cv }}
-      <a href="{{ . }}" class="btn-secondary" target="_blank" rel="noopener">Download CV</a>
+      <a href="{{ . }}" class="cv-card" target="_blank" rel="noopener">
+        <span class="cv-lang">EN</span>
+        <span>Download CV</span>
+      </a>
+      {{ end }}
+      {{ with site.Params.cv_fr }}
+      <a href="{{ . }}" class="cv-card" target="_blank" rel="noopener">
+        <span class="cv-lang">FR</span>
+        <span>Télécharger le CV</span>
+      </a>
       {{ end }}
     </div>
   </div>
