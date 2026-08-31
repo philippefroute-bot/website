@@ -11,6 +11,6 @@ My academic journey originated in Law and Economics, where I examined how legal 
 
 My recent work focuses on international transitions, the transformation of organizations and higher education institutions, knowledge transfer mechanisms, migration dynamics, and the economic implications of artificial intelligence. In particular, I am developing a research program on the role of judgment, decision-making, and human capital formation in AI-driven economies.
 
-I lead the multidisciplinary graduate program on International Transitions and the Firm of Tomorrow at the AEI International School of Université Paris-Est Créteil and contribute to the development of research activities on international transitions within the LIPHA research laboratory.
+I lead the multidisciplinary graduate program on International Transitions and the Enterprise of Tomorrow at the AEI International School of Université Paris-Est Créteil and contribute to the development of research activities on international transitions within the LIPHA research laboratory.
 
 Having obtained my Habilitation à Diriger des Recherches (HDR), I supervise doctoral research and develop interdisciplinary collaborations at the interface of economics, management, law, and international studies. Through my research, I seek to better understand how institutions, organizations, and education systems can foster resilience, adaptation, and innovation in periods of profound technological and societal change.
