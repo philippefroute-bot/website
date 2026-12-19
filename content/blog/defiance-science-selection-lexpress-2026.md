@@ -8,7 +8,7 @@ image: "/img/defiance-lexpress-2026.jpg"
 
 <img src="/img/defiance-lexpress-2026.jpg" alt="Couverture de « La défiance de la société envers la science » (EMS, 2026), retenu par L’Express parmi les sept livres de management de l’année" style="width:100%;height:auto;margin-bottom:1.5rem">
 
-*La défiance de la société envers la science. Plaidoyer pour une science engagée*, ouvrage collectif dirigé par Philippe Frouté et Olivier Meier (éditions EMS, collection « Questions de société », 2026), figure parmi les sept livres de management de l’année retenus par **L’Express**. Le magazine a publié le 17 décembre 2026 un dossier intitulé « Les livres incontournables de 2026 » (n° 3937, p. 64, article de Laurent Berbon), dans lequel sept professeurs de management, en Europe et aux États-Unis, présentent chacun leur ouvrage coup de cœur de l’année.
+*La défiance de la société envers la science. Plaidoyer pour une science engagée*, ouvrage collectif dirigé par Philippe Frouté, professeur d’économie, et Olivier Meier, professeur de gestion, tous deux à l’Université Paris-Est Créteil (éditions EMS, collection « Questions de société », 2026), figure parmi les sept livres de management de l’année retenus par **L’Express**. Le magazine a publié le 17 décembre 2026 un dossier intitulé « Les livres incontournables de 2026 » (n° 3937, p. 64, article de Laurent Berbon), dans lequel sept professeurs de management, en Europe et aux États-Unis, présentent chacun leur ouvrage coup de cœur de l’année.
 
 ## Le choix de Maria Giuseppina Bruna
 
@@ -30,7 +30,7 @@ Je remercie chaleureusement chacun des contributeurs, Olivier Meier, avec qui no
 ## Questions fréquentes
 
 **Qui a écrit « La défiance de la société envers la science » ?**
-C’est un ouvrage collectif dirigé par Philippe Frouté, professeur d’économie à l’Université Paris-Est Créteil, et Olivier Meier. Il rassemble douze contributeurs de disciplines variées : gestion, économie, droit, psychologie, sciences politiques, histoire des sciences et médecine.
+C’est un ouvrage collectif dirigé par Philippe Frouté, professeur d’économie à l’Université Paris-Est Créteil, et Olivier Meier, professeur de gestion à l’Université Paris-Est Créteil. Il rassemble douze contributeurs de disciplines variées : gestion, économie, droit, psychologie, sciences politiques, histoire des sciences et médecine.
 
 **Quelle distinction l’ouvrage a-t-il reçue ?**
 L’Express l’a retenu parmi ses sept « livres incontournables de 2026 » en management (numéro du 17 décembre 2026), sur proposition de Maria Giuseppina Bruna, doyenne de la recherche à l’IPAG Business School.
@@ -56,7 +56,7 @@ Pour aller plus loin : [la version anglaise de ce billet](/blog/distrust-of-scie
   "isPartOf": { "@type": "BookSeries", "name": "Questions de société" },
   "editor": [
     { "@type": "Person", "name": "Philippe Frouté", "url": "https://philippefroute.fr/", "affiliation": { "@type": "CollegeOrUniversity", "name": "Université Paris-Est Créteil" } },
-    { "@type": "Person", "name": "Olivier Meier" }
+    { "@type": "Person", "name": "Olivier Meier", "affiliation": { "@type": "CollegeOrUniversity", "name": "Université Paris-Est Créteil" } }
   ],
   "contributor": ["Olivier Bondéelle", "Dominique Bourqui", "David Claivaz", "Magalie Debisshop", "Ondřej Filipec", "Hélène Jalin", "Bertrand du Marais", "Sascha Nick", "Jean-Claude Ruano-Borbalan", "Pierre Wolkenstein"],
   "about": ["défiance envers la science", "relations science-société", "science ouverte", "science participative", "désinformation", "management"],

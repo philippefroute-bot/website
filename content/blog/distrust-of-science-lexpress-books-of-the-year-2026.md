@@ -8,7 +8,7 @@ image: "/img/distrust-lexpress-2026.jpg"
 
 <img src="/img/distrust-lexpress-2026.jpg" alt="Cover of Society's Distrust of Science (EMS, 2026); its French edition was selected by L'Express as one of the seven management books of the year" style="width:100%;height:auto;margin-bottom:1.5rem">
 
-*La défiance de la société envers la science. Plaidoyer pour une science engagée*, the edited volume by Philippe Frouté and Olivier Meier published by EMS in the "Questions de société" series, has been selected by the French weekly news magazine **L'Express** as one of the seven management books of 2026. The book is also available in English as *Society's Distrust of Science: A Plea for Engaged Science* (EMS, 2026).
+*La défiance de la société envers la science. Plaidoyer pour une science engagée*, the edited volume by Philippe Frouté, Professor of Economics, and Olivier Meier, Professor of Management, both at Université Paris-Est Créteil, published by EMS in the "Questions de société" series, has been selected by the French weekly news magazine **L'Express** as one of the seven management books of 2026. The book is also available in English as *Society's Distrust of Science: A Plea for Engaged Science* (EMS, 2026).
 
 The selection appeared in L'Express on 17 December 2026 (issue no. 3937, p. 64), in a feature by Laurent Berbon entitled "Les livres incontournables de 2026" ("The must-read books of 2026"). Seven management professors in Europe and the United States each presented their favourite book of the year.
 
@@ -34,7 +34,7 @@ My warm thanks to every contributor, to Olivier Meier, with whom we built this p
 ## Frequently asked questions
 
 **Who wrote *Society's Distrust of Science*?**
-It is an edited volume, directed by Philippe Frouté, Professor of Economics at Université Paris-Est Créteil, and Olivier Meier. It brings together twelve contributors from management, economics, law, psychology, political science, history of science and medicine.
+It is an edited volume, directed by Philippe Frouté, Professor of Economics at Université Paris-Est Créteil, and Olivier Meier, Professor of Management at Université Paris-Est Créteil. It brings together twelve contributors from management, economics, law, psychology, political science, history of science and medicine.
 
 **What recognition has the book received?**
 L'Express selected its French edition as one of the seven "must-read books of 2026" in management (issue of 17 December 2026), on the recommendation of Maria Giuseppina Bruna, Dean of Research at IPAG Business School.
@@ -58,7 +58,7 @@ Read more: [this post in French](/blog/defiance-science-selection-lexpress-2026/
   "isPartOf": { "@type": "BookSeries", "name": "Questions de société" },
   "editor": [
     { "@type": "Person", "name": "Philippe Frouté", "url": "https://philippefroute.fr/", "affiliation": { "@type": "CollegeOrUniversity", "name": "Université Paris-Est Créteil" } },
-    { "@type": "Person", "name": "Olivier Meier" }
+    { "@type": "Person", "name": "Olivier Meier", "affiliation": { "@type": "CollegeOrUniversity", "name": "Université Paris-Est Créteil" } }
   ],
   "contributor": ["Olivier Bondéelle", "Dominique Bourqui", "David Claivaz", "Magalie Debisshop", "Ondřej Filipec", "Hélène Jalin", "Bertrand du Marais", "Sascha Nick", "Jean-Claude Ruano-Borbalan", "Pierre Wolkenstein"],
   "about": ["distrust of science", "trust in science", "science and society", "open science", "participatory science", "disinformation", "management"],
