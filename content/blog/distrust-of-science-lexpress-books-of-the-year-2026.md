@@ -27,7 +27,7 @@ The other titles in the selection include Erhard Friedberg's *L'Hubris des dirig
 
 Questioning of scientific knowledge has become a global phenomenon. It goes beyond a simple misunderstanding of facts: distrust of science weakens the bond between researchers, institutions and citizens, amid disinformation and polarised public debate. The book asks how a lasting dialogue between academia and society can be restored, and how the production, circulation and sharing of knowledge can be rethought. Its answer is a case for a more open, transparent and participatory science, understood as a common good serving collective decisions.
 
-The volume grew out of the "Science With and For Society" (SAPS) initiative at Université Paris-Est Créteil (UPEC). The foreword is by Karine Bergès, President of UPEC, and Olivier Bondéelle. Contributors are Olivier Bondéelle, Dominique Bourqui, David Claivaz, Magalie Debisshop, Ondřej Filipec, Philippe Frouté, Hélène Jalin, Bertrand du Marais, Olivier Meier, Sascha Nick, Jean-Claude Ruano-Borbalan and Pierre Wolkenstein.
+The volume grew out of the "Science With and For Society" (SAPS) initiative at Université Paris-Est Créteil (UPEC). The foreword is by Karine Bergès, former President of UPEC, and Olivier Bondéelle. Contributors are Olivier Bondéelle, Dominique Bourqui, David Claivaz, Magalie Debisshop, Ondřej Filipec, Philippe Frouté, Hélène Jalin, Bertrand du Marais, Olivier Meier, Sascha Nick, Jean-Claude Ruano-Borbalan and Pierre Wolkenstein.
 
 My warm thanks to every contributor, to Olivier Meier, with whom we built this project and the "Questions de société" series, and to EMS.
 
