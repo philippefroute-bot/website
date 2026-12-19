@@ -21,14 +21,15 @@
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:title" content="{{ if .IsHome }}{{ site.Params.name }} | Economist{{ else }}{{ .Title }} | {{ site.Params.name }}{{ end }}">
 <meta property="og:description" content="{{ $desc | truncate 160 }}">
-<meta property="og:image" content="{{ "img/pic-2026.jpg" | absURL }}">
+{{ $ogimg := "img/pic-2026.jpg" | absURL }}{{ with .Params.image }}{{ $ogimg = . | absURL }}{{ end }}
+<meta property="og:image" content="{{ $ogimg }}">
 <meta property="og:site_name" content="{{ site.Params.name }}">
 <meta property="og:locale" content="en_US">
 
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="{{ if .Params.image }}summary_large_image{{ else }}summary{{ end }}">
 <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Params.name }} | Economist{{ else }}{{ .Title }} | {{ site.Params.name }}{{ end }}">
 <meta name="twitter:description" content="{{ $desc | truncate 160 }}">
-<meta name="twitter:image" content="{{ "img/pic-2026.jpg" | absURL }}">
+<meta name="twitter:image" content="{{ $ogimg }}">
 
 {{ if .IsHome }}
 <script type="application/ld+json">
