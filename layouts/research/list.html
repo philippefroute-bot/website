@@ -74,7 +74,7 @@
           {{ if .Date }}<time>{{ .Date.Format "2006" }}</time>{{ end }}
           {{ with .Params.publisher }}<span class="journal">{{ . }}</span>{{ end }}
           {{ with .Params.booktype }}<span class="status-badge published">{{ . }}</span>{{ end }}
-          {{ with .Params.award }}<span class="status-badge award">🏆 {{ . }}</span>{{ end }}
+          {{ if .Params.award }}{{ $icon := .Params.award_icon | default "🏆" }}{{ if .Params.award_url }}<a href="{{ .Params.award_url }}" class="status-badge award" style="text-decoration:none">{{ $icon }} {{ .Params.award }}</a>{{ else }}<span class="status-badge award">{{ $icon }} {{ .Params.award }}</span>{{ end }}{{ end }}
         </div>
         <h3 class="entry-title">
           {{ if .Params.book_url }}
