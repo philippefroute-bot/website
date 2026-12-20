@@ -4,9 +4,9 @@ date: 2026-08-27
 weight: 5
 book: true
 booktype: "Co-edited"
-award: "L'Express · Must-read management books of 2026"
+award: "Sélection L'Express · Incontournables du management 2026"
 award_icon: "⭐"
-award_url: "/blog/distrust-of-science-lexpress-books-of-the-year-2026/"
+award_url: "/blog/defiance-science-selection-lexpress-2026/"
 publisher: "EMS Éditions, 2026"
 coauthors: ["Olivier Meier"]
 cover: "/img/journals/societys-distrust-of-science.jpg"
