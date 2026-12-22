@@ -7,7 +7,7 @@ editors_in_chief:
   - name: "Alexandra d'Anglemont de Tassigny"
     role: "Associate Professor in Fundamental and Clinical Biological Sciences; Director of EPISEN, Université Paris-Est Créteil"
   - name: "Philippe Frouté"
-    role: "Professor in Economics; Researcher at LIPHA Paris-Est; Director of AEI International School, Université Paris-Est Créteil"
+    role: "Founder of the journal; Professor in Economics; Researcher at LIPHA Paris-Est; Director of AEI International School, Université Paris-Est Créteil"
 managing_editor:
   name: "Helen Mundler"
   role: "Associate Professor (HDR), Université Paris-Est Créteil; Lecturer at AEI International School; Researcher at LERMA (UR 853)"
