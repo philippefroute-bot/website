@@ -1,6 +1,6 @@
 ---
 title: "Home"
-description: "Philippe FROUTÉ — Professor in Economics at Université Paris-Est Créteil (UPEC), France. Research in Law and Economics, Public Economics, Public Finance, and Transitions Economics."
+description: "Philippe FROUTÉ — Professor in Economics at Université Paris-Est Créteil (UPEC), France. Institutional public economist working on legal and financial rules, the actors who apply them, and how both change through crises and transitions."
 ---
 
 I am a Professor in Economics at Université Paris-Est Créteil (UPEC), France, and a member of the LIPHA research laboratory.

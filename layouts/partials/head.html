@@ -53,7 +53,7 @@
     "{{ site.Params.orcid }}",
     "{{ site.Params.repec }}"
   ],
-  "knowsAbout": ["Law and Economics", "Public Economics", "Public Finance", "Transitions Economics"],
+  "knowsAbout": {{ site.Params.researchAreas | jsonify | safeJS }},
   "alumniOf": {
     "@type": "CollegeOrUniversity",
     "name": "Université Paris 1 Panthéon-Sorbonne"

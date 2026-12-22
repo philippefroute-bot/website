@@ -9,7 +9,7 @@ buildFuture = true
   name        = "Dr. Philippe FROUTÉ"
   role        = "Professor in Economics"
   institution = "Université Paris-Est Créteil - France"
-  bio         = "Professor in Economics at Université Paris-Est Créteil (UPEC), France. Research in Law and Economics, Public Economics, Public Finance, and Transitions Economics."
+  bio         = "Professor in Economics at Université Paris-Est Créteil (UPEC), France. Institutional public economist working on legal and financial rules, the actors who apply them, and how both change through crises and transitions."
   email       = "philippe.froute@u-pec.fr"
   photo       = "/img/pic-2026.jpg"
   cv          = "/files/CV.pdf"
@@ -18,7 +18,7 @@ buildFuture = true
   ssrn        = "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=866934"
   orcid       = "https://orcid.org/0000-0002-9220-5606"
   repec       = "https://ideas.repec.org/e/pfr154.html"
-  researchAreas = ["Law and Economics", "Public Economics", "Public Finance", "Transitions Economics"]
+  researchAreas = ["Public Economics", "Institutional Economics", "Law and Economics", "Economics of Transitions"]
 
 [menu]
   [[menu.main]]
